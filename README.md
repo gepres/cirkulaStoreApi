@@ -1,6 +1,6 @@
 # Cirkula Stores API
+API REST desarrollada en **ASP.NET Core 8** como solución a la prueba técnica de Cirkula. Permite gestionar tiendas mediante operaciones CRUD completas, calcular la distancia desde un punto de origen hasta cada tienda, e indicar si la tienda se encuentra abierta en el momento de la consulta.
 
-API REST desarrollada en **ASP.NET Core 8** como solución a la prueba técnica de Cirkula.
 ---
 
 ## Tecnologías utilizadas
