@@ -1,0 +1,61 @@
+# ─── Compilación ─────────────────────────────────────────────────────────────
+bin/
+obj/
+out/
+
+# ─── Visual Studio / Rider ───────────────────────────────────────────────────
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.DotSettings.user
+
+# ─── Base de datos SQLite (generada automáticamente al ejecutar) ──────────────
+*.db
+*.db-shm
+*.db-wal
+
+# ─── Publicación / despliegue ────────────────────────────────────────────────
+publish/
+*.pubxml
+*.pubxml.user
+
+# ─── NuGet ───────────────────────────────────────────────────────────────────
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+packages/
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+*.log
+logs/
+LogFiles/
+
+# ─── Secretos y configuración local ──────────────────────────────────────────
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+.env
+.env.local
+
+# ─── Cobertura de tests ───────────────────────────────────────────────────────
+coverage/
+*.coverage
+*.coveragexml
+TestResults/
+
+# ─── Sistema operativo ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Archivos temporales ─────────────────────────────────────────────────────
+*.tmp
+*.temp
+*.swp
+*~
