@@ -55,7 +55,7 @@ namespace CirkulaStoresApi.Migrations
                         new
                         {
                             Id = 1,
-                            BannerUrl = "https://via.placeholder.com/800x200?text=Tienda+Centro",
+                            BannerUrl = "https://placehold.co/800x200?text=Tienda+Centro",
                             CloseTime = "19:00",
                             Latitude = -34.603700000000003,
                             Longitude = -58.381599999999999,
@@ -65,7 +65,7 @@ namespace CirkulaStoresApi.Migrations
                         new
                         {
                             Id = 2,
-                            BannerUrl = "https://via.placeholder.com/800x200?text=Tienda+Norte",
+                            BannerUrl = "https://placehold.co/800x200?text=Tienda+Norte",
                             CloseTime = "20:30",
                             Latitude = -34.549999999999997,
                             Longitude = -58.450000000000003,
@@ -75,7 +75,7 @@ namespace CirkulaStoresApi.Migrations
                         new
                         {
                             Id = 3,
-                            BannerUrl = "https://via.placeholder.com/800x200?text=Tienda+Sur",
+                            BannerUrl = "https://placehold.co/800x200?text=Tienda+Sur",
                             CloseTime = "18:00",
                             Latitude = -34.670000000000002,
                             Longitude = -58.359999999999999,

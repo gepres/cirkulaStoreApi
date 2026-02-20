@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CirkulaStoresApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e7e0205184dc609ccf851bf5792da3db223c2a79")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1bfaae6683eb00490bd55eb0749a1b571f6fc939")]
 [assembly: System.Reflection.AssemblyProductAttribute("CirkulaStoresApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CirkulaStoresApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -122,7 +122,7 @@ GET http://localhost:5050/api/stores?latitude=-34.6037&longitude=-58.3816
     {
       "id": 1,
       "name": "Tienda Centro",
-      "bannerUrl": "https://via.placeholder.com/800x200?text=Tienda+Centro",
+      "bannerUrl": "https://placehold.co/800x200?text=Tienda+Centro",
       "latitude": -34.6037,
       "longitude": -58.3816,
       "openTime": "09:00 AM",
@@ -133,7 +133,7 @@ GET http://localhost:5050/api/stores?latitude=-34.6037&longitude=-58.3816
     {
       "id": 3,
       "name": "Tienda Sur",
-      "bannerUrl": "https://via.placeholder.com/800x200?text=Tienda+Sur",
+      "bannerUrl": "https://placehold.co/800x200?text=Tienda+Sur",
       "latitude": -34.67,
       "longitude": -58.36,
       "openTime": "08:00 AM",
@@ -163,7 +163,7 @@ GET http://localhost:5050/api/stores/1
 {
   "id": 1,
   "name": "Tienda Centro",
-  "bannerUrl": "https://via.placeholder.com/800x200?text=Tienda+Centro",
+  "bannerUrl": "https://placehold.co/800x200?text=Tienda+Centro",
   "latitude": -34.6037,
   "longitude": -58.3816,
   "openTime": "09:00",

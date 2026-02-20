@@ -19,7 +19,7 @@ public class AppDbContext : DbContext
             {
                 Id = 1,
                 Name = "Tienda Centro",
-                BannerUrl = "https://via.placeholder.com/800x200?text=Tienda+Centro",
+                BannerUrl = "https://placehold.co/800x200?text=Tienda+Centro",
                 Latitude = -34.6037,
                 Longitude = -58.3816,
                 OpenTime = "09:00",
@@ -29,7 +29,7 @@ public class AppDbContext : DbContext
             {
                 Id = 2,
                 Name = "Tienda Norte",
-                BannerUrl = "https://via.placeholder.com/800x200?text=Tienda+Norte",
+                BannerUrl = "https://placehold.co/800x200?text=Tienda+Norte",
                 Latitude = -34.5500,
                 Longitude = -58.4500,
                 OpenTime = "10:00",
@@ -39,7 +39,7 @@ public class AppDbContext : DbContext
             {
                 Id = 3,
                 Name = "Tienda Sur",
-                BannerUrl = "https://via.placeholder.com/800x200?text=Tienda+Sur",
+                BannerUrl = "https://placehold.co/800x200?text=Tienda+Sur",
                 Latitude = -34.6700,
                 Longitude = -58.3600,
                 OpenTime = "08:00",

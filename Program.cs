@@ -47,15 +47,13 @@ using (var scope = app.Services.CreateScope())
     db.Database.Migrate();
 }
 
-if (app.Environment.IsDevelopment())
+// Swagger disponible
+app.UseSwagger();
+app.UseSwaggerUI(c =>
 {
-    app.UseSwagger();
-    app.UseSwaggerUI(c =>
-    {
-        c.SwaggerEndpoint("/swagger/v1/swagger.json", "Cirkula Stores API v1");
-        c.RoutePrefix = string.Empty; // Swagger en la raíz "/"
-    });
-}
+    c.SwaggerEndpoint("/swagger/v1/swagger.json", "Cirkula Stores API v1");
+    c.RoutePrefix = string.Empty; // Swagger en la raíz "/"
+});
 
 app.UseHttpsRedirection();
 app.UseCors();
