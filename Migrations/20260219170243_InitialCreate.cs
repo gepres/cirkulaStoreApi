@@ -35,9 +35,9 @@ namespace CirkulaStoresApi.Migrations
                 columns: new[] { "Id", "BannerUrl", "CloseTime", "Latitude", "Longitude", "Name", "OpenTime" },
                 values: new object[,]
                 {
-                    { 1, "https://placehold.co/800x200?text=Tienda+Centro", "19:00", -34.603700000000003, -58.381599999999999, "Tienda Centro", "09:00" },
-                    { 2, "https://placehold.co/800x200?text=Tienda+Norte", "20:30", -34.549999999999997, -58.450000000000003, "Tienda Norte", "10:00" },
-                    { 3, "https://placehold.co/800x200?text=Tienda+Sur", "18:00", -34.670000000000002, -58.359999999999999, "Tienda Sur", "08:00" }
+                    { 1, "https://placehold.co/800x200/png?text=Tienda+Centro", "19:00", -12.0742, -77.0625, "Tienda Centro", "09:00" },
+                    { 2, "https://placehold.co/800x200/png?text=Tienda+Norte", "20:30", -12.0700, -77.0490, "Tienda Norte", "10:00" },
+                    { 3, "https://placehold.co/800x200/png?text=Tienda+Sur", "18:00", -12.0800, -77.0640, "Tienda Sur", "08:00" }
                 });
         }
 

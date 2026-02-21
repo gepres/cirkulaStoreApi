@@ -112,7 +112,7 @@ Devuelve todas las tiendas con la distancia calculada desde el punto de origen y
 
 **Ejemplo de request:**
 ```
-GET http://localhost:5050/api/stores?latitude=-34.6037&longitude=-58.3816
+GET http://localhost:5050/api/stores?latitude=-12.0742&longitude=-77.0625
 ```
 
 **Ejemplo de respuesta:**
@@ -122,9 +122,9 @@ GET http://localhost:5050/api/stores?latitude=-34.6037&longitude=-58.3816
     {
       "id": 1,
       "name": "Tienda Centro",
-      "bannerUrl": "https://placehold.co/800x200?text=Tienda+Centro",
-      "latitude": -34.6037,
-      "longitude": -58.3816,
+      "bannerUrl": "https://placehold.co/800x200/png?text=Tienda+Centro",
+      "latitude": -12.0742,
+      "longitude": -77.0625,
       "openTime": "09:00 AM",
       "closeTime": "07:00 PM",
       "distanceInKm": 0.0,
@@ -133,9 +133,9 @@ GET http://localhost:5050/api/stores?latitude=-34.6037&longitude=-58.3816
     {
       "id": 3,
       "name": "Tienda Sur",
-      "bannerUrl": "https://placehold.co/800x200?text=Tienda+Sur",
-      "latitude": -34.67,
-      "longitude": -58.36,
+      "bannerUrl": "https://placehold.co/800x200/png?text=Tienda+Sur",
+      "latitude": -12.08,
+      "longitude": -77.064,
       "openTime": "08:00 AM",
       "closeTime": "06:00 PM",
       "distanceInKm": 7.63,
@@ -163,9 +163,9 @@ GET http://localhost:5050/api/stores/1
 {
   "id": 1,
   "name": "Tienda Centro",
-  "bannerUrl": "https://placehold.co/800x200?text=Tienda+Centro",
-  "latitude": -34.6037,
-  "longitude": -58.3816,
+  "bannerUrl": "https://placehold.co/800x200/png?text=Tienda+Centro",
+  "latitude": -12.0742,
+  "longitude": -77.0625,
   "openTime": "09:00",
   "closeTime": "19:00"
 }
@@ -194,8 +194,8 @@ Content-Type: application/json
 {
   "name": "Tienda Nueva",
   "bannerUrl": "https://example.com/banner.jpg",
-  "latitude": -34.615,
-  "longitude": -58.370,
+  "latitude": -12.0750,
+  "longitude": -77.0600,
   "openTime": "08:00",
   "closeTime": "21:00"
 }
@@ -207,8 +207,8 @@ Content-Type: application/json
   "id": 4,
   "name": "Tienda Nueva",
   "bannerUrl": "https://example.com/banner.jpg",
-  "latitude": -34.615,
-  "longitude": -58.37,
+  "latitude": -12.075,
+  "longitude": -77.06,
   "openTime": "08:00",
   "closeTime": "21:00"
 }
@@ -242,8 +242,8 @@ Content-Type: application/json
 {
   "name": "Tienda Centro Actualizada",
   "bannerUrl": "https://example.com/nuevo-banner.jpg",
-  "latitude": -34.6037,
-  "longitude": -58.3816,
+  "latitude": -12.0742,
+  "longitude": -77.0625,
   "openTime": "10:00",
   "closeTime": "22:00"
 }
@@ -305,7 +305,7 @@ Cruce medianoche (22:00 – 02:00): isOpen = horaActual >= 22:00 OR  horaActual 
 
 | # | Nombre | Método | URL |
 |---|--------|--------|-----|
-| 1 | Listar tiendas | GET | `http://localhost:5050/api/stores?latitude=-34.6037&longitude=-58.3816` |
+| 1 | Listar tiendas | GET | `http://localhost:5050/api/stores?latitude=-12.0742&longitude=-77.0625` |
 | 2 | Obtener tienda | GET | `http://localhost:5050/api/stores/1` |
 | 3 | Crear tienda | POST | `http://localhost:5050/api/stores` |
 | 4 | Actualizar tienda | PUT | `http://localhost:5050/api/stores/1` |
